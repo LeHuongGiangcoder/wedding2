@@ -22,9 +22,9 @@
   --color-neo-blue: var(--neo-blue);
   --color-neo-yellow: var(--neo-yellow);
   
-  --font-sans: var(--font-inter), sans-serif;
+  --font-sans: var(--font-coders-crux), ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   --font-bernoru: var(--font-bernoru), "Arial Black", sans-serif;
-  --font-courier: var(--font-courier), monospace;
+  --font-courier: var(--font-coders-crux), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 }
 
 body {
@@ -40,7 +40,14 @@ body {
   }
 }
 
-
+/* Pixel Font Overrides (SVN-Coders' Crux) */
+.font-sans, .font-courier {
+  font-weight: normal !important; /* Prevent faux bolding on pixel fonts which causes blurriness */
+  letter-spacing: 0.025em; /* Need slight tracking to prevent bleeding */
+  -webkit-font-smoothing: none;
+  /* Pixel fonts need to be slightly larger */
+  font-size: 110%; 
+}
 /* Base Brutalist Styles */
 .brutalist-button {
   border: 3px solid var(--text-main);

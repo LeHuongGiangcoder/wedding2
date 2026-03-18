@@ -52,8 +52,8 @@ export default function StorySection() {
           TẬP 1: BỌN MÌNH
         </h2>
         
-        <div className="bg-white text-black p-6 md:p-10 brutalist-border border-black rotate-1 max-w-2xl transform transition-transform duration-200 pointer-events-auto shadow-[12px_12px_0_0_#333]">
-          <p className="font-sans text-lg md:text-xl leading-relaxed font-bold">
+        <div className="bg-white text-black p-6 md:p-10 brutalist-border border-black rotate-1 max-w-5xl transform transition-transform duration-200 pointer-events-auto shadow-[12px_12px_0_0_#333]">
+          <p className="font-sans text-2xl md:text-4xl leading-relaxed">
             Từ những con beat lofi đến những đêm cháy máy trên stage. <br /><br />
             Bọn mình tìm thấy nhau giữa cái nhịp điệu xô bồ của Hà Nội. Không khoa trương, chỉ cần đi cùng nhau là đủ bật mode on. 
           </p>
@@ -80,8 +80,8 @@ export default function StorySection() {
                 sizes="(max-width: 768px) 100vw, 33vw"
               />
             </div>
-            <div className="mt-3 text-center font-courier font-bold text-sm text-black">
-              <span className="bg-gray-200 px-2 py-1 italic">TAPE {photo.id}</span>
+            <div className="mt-3 text-center font-courier text-xl text-black">
+              <span className="bg-gray-200 px-2 py-1">TAPE {photo.id}</span>
             </div>
           </div>
         ))}

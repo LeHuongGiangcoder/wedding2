@@ -35,7 +35,7 @@ export default function EventDetailsSection() {
           <div className="bg-white brutalist-border p-6 md:p-10 shadow-[8px_8px_0_0_var(--text-main)] transform -rotate-1 hover:rotate-1 transition-transform border-4 border-black">
             <h3 className="font-bernoru text-3xl md:text-4xl mb-6 border-b-4 border-dark pb-2 inline-block">TIMELINE</h3>
             
-            <ul className="space-y-6 md:space-y-8 font-courier text-base md:text-lg font-bold">
+            <ul className="space-y-6 md:space-y-8 font-courier text-xl md:text-3xl">
               <li className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2 border-b-2 border-dashed border-dark pb-3">
                 <span className="w-fit bg-black text-white px-2 py-1">17:00</span>
                 <span className="text-right sm:text-left">CHILL & ĐÓN KHÁCH</span>
@@ -48,7 +48,7 @@ export default function EventDetailsSection() {
                 <span className="w-fit bg-neo-green text-dark px-2 py-1 border-2 border-black">18:30</span>
                 <span className="text-right sm:text-left">LÊN NHẠC & NHẬP TIỆC</span>
               </li>
-              <li className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2 pt-3 text-neo-red text-lg md:text-xl">
+              <li className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2 pt-3 text-neo-red text-2xl md:text-4xl">
                 <span className="w-fit">[?] TILL LATE</span>
                 <span className="text-right sm:text-left">AFTER PARTY</span>
               </li>
@@ -59,11 +59,11 @@ export default function EventDetailsSection() {
           <div className="bg-dark text-white brutalist-border border-4 border-white p-6 md:p-10 shadow-[8px_8px_0_0_#fff] transform rotate-1 hover:-rotate-1 transition-transform">
             <h3 className="font-bernoru text-4xl mb-6 text-white border-b-4 border-white pb-2 inline-block">LOCATION</h3>
             
-            <div className="font-sans text-xl mb-8 space-y-4">
-              <p className="font-bold border-l-4 border-neo-red pl-4">Ngày gõ nhịp: <br/><span className="text-white font-courier text-2xl">25 . 12 . 2026</span></p>
+            <div className="font-sans text-2xl mb-8 space-y-4">
+              <p className="border-l-4 border-neo-red pl-4">Ngày gõ nhịp: <br/><span className="text-white font-courier text-4xl">25 . 12 . 2026</span></p>
               <br/>
-              <p className="font-bold text-2xl uppercase">Hội trường Thống Nhất</p>
-              <p className="text-gray-400 text-base">Tầng 69, Landmark Lofi, Thành phố Hà Nội</p>
+              <p className="text-3xl uppercase">Hội trường Thống Nhất</p>
+              <p className="text-gray-400 text-xl">Tầng 69, Landmark Lofi, Thành phố Hà Nội</p>
             </div>
             
             <a 

@@ -34,18 +34,18 @@ export default function HeroSection() {
       </h1>
       
       <div className="mt-6 md:mt-8 z-10 rotate-2 hover:-rotate-1 transition-transform duration-100">
-        <p className="font-courier text-white text-sm sm:text-lg md:text-3xl bg-black px-3 py-1.5 md:px-4 md:py-2 brutalist-border text-center">
+        <p className="font-courier text-white text-2xl sm:text-5xl md:text-8xl bg-black px-4 py-2 md:px-6 md:py-3 brutalist-border text-center tracking-widest">
           LOADING... HÔN LỄ ÁP MÁI
         </p>
       </div>
       
       <div className="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce z-10">
-        <p className="font-courier text-sm font-bold bg-white text-black px-2">
+        <p className="font-courier text-2xl md:text-4xl bg-white text-black px-4 py-2 shadow-[4px_4px_0_0_rgba(0,0,0,1)] tracking-wider">
           [SCROLL DOWN, HOMIE]
         </p>
       </div>
       
-      <div className="marquee-container absolute top-4 left-0 w-full overflow-hidden flex whitespace-nowrap bg-white text-black py-1 font-courier font-bold border-y-2 border-black rotate-1">
+      <div className="marquee-container absolute top-4 left-0 w-full overflow-hidden flex whitespace-nowrap bg-white text-black py-2 font-courier text-4xl border-y-2 border-black rotate-1 tracking-wider">
         <div className="animate-marquee inline-block">
           THE DROP /// 2026 /// THE DROP /// 2026 /// THE DROP /// 2026 /// THE DROP /// 2026 /// THE DROP /// 2026 /// 
         </div>

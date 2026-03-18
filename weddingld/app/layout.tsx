@@ -1,11 +1,7 @@
 import type { Metadata } from "next";
-import { Inter, Anton, Roboto_Mono } from "next/font/google";
+import { Anton } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
-
-const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin", "vietnamese"],
-});
 
 const anton = Anton({
   weight: "400",
@@ -13,9 +9,9 @@ const anton = Anton({
   subsets: ["latin", "vietnamese"],
 });
 
-const robotoMono = Roboto_Mono({
-  variable: "--font-courier",
-  subsets: ["latin", "vietnamese"],
+const codersCrux = localFont({
+  src: "../public/coders_crux.ttf",
+  variable: "--font-coders-crux", // We will map this to font-sans and font-courier in globals.css
 });
 
 import CustomCursor from "./components/CustomCursor";
@@ -33,7 +29,7 @@ export default function RootLayout({
   return (
     <html lang="vi">
       <body
-        className={`${inter.variable} ${anton.variable} ${robotoMono.variable} antialiased font-sans bg-dark text-white`}
+        className={`${codersCrux.variable} ${anton.variable} antialiased font-sans bg-dark text-white`}
       >
         <CustomCursor />
         {children}
